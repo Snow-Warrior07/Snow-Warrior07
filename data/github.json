@@ -1,6 +1,6 @@
 {
   "username": "Snow-Warrior07",
-  "updated": "2026-11-30",
+  "updated": "2026-12-02",
   "joined": "2025-02-02",
   "publicRepos": 11,
   "followers": 0,
@@ -15,10 +15,10 @@
     "Dockerfile": 1760,
     "Python": 425533,
     "MATLAB": 1391,
+    "C++": 2598,
     "Verilog": 32524,
     "SystemVerilog": 6216,
-    "Tcl": 1320,
-    "C++": 2598
+    "Tcl": 1320
   },
   "calendar": [
     {
@@ -1483,6 +1483,10 @@
     },
     {
       "date": "2026-11-30",
+      "contributionCount": 0
+    },
+    {
+      "date": "2026-12-01",
       "contributionCount": 0
     }
   ],
